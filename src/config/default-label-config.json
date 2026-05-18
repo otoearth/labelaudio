@@ -1,0 +1,197 @@
+{
+  "id": "general-audio-tagging",
+  "displayName": "General audio tagging",
+  "primaryField": "category",
+  "unlabeledStyle": {
+    "color": "oklch(0.76 0.14 80)",
+    "prefix": "?",
+    "label": "Unlabeled"
+  },
+  "notesToggle": {
+    "title": "Review notes",
+    "activeWhenAny": ["needsReview", "annotationNote"]
+  },
+  "fields": [
+    {
+      "id": "category",
+      "label": "Category",
+      "kind": "choice",
+      "layout": "primary",
+      "required": true,
+      "options": [
+        {
+          "value": "Speech",
+          "label": "Speech",
+          "prefix": "S",
+          "color": "oklch(0.63 0.15 245)"
+        },
+        {
+          "value": "Non-speech vocalization",
+          "label": "Vocalization",
+          "prefix": "V",
+          "color": "oklch(0.7 0.16 165)"
+        },
+        {
+          "value": "Music",
+          "label": "Music",
+          "prefix": "M",
+          "color": "oklch(0.68 0.17 310)"
+        },
+        {
+          "value": "Environmental sound",
+          "label": "Environment",
+          "prefix": "E",
+          "color": "oklch(0.66 0.15 135)"
+        },
+        {
+          "value": "Noise or artifact",
+          "label": "Noise",
+          "prefix": "N",
+          "color": "oklch(0.65 0.18 35)"
+        },
+        {
+          "value": "Silence",
+          "label": "Silence",
+          "prefix": "-",
+          "color": "oklch(0.58 0.04 260)"
+        }
+      ]
+    },
+    {
+      "id": "emotion",
+      "label": "Emotion",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Speech"
+      },
+      "options": [
+        { "value": "Neutral", "label": "Neutral" },
+        { "value": "Happy", "label": "Happy" },
+        { "value": "Sad", "label": "Sad" },
+        { "value": "Angry", "label": "Angry" },
+        { "value": "Fearful", "label": "Fearful" },
+        { "value": "Surprised", "label": "Surprised" },
+        { "value": "Calm", "label": "Calm" },
+        { "value": "Excited", "label": "Excited" },
+        { "value": "Frustrated", "label": "Frustrated" },
+        { "value": "Unclear", "label": "Unclear" }
+      ]
+    },
+    {
+      "id": "vocalizationType",
+      "label": "Vocalization",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Non-speech vocalization"
+      },
+      "options": [
+        { "value": "Laughter", "label": "Laughter" },
+        { "value": "Crying", "label": "Crying" },
+        { "value": "Breath", "label": "Breath" },
+        { "value": "Cough", "label": "Cough" },
+        { "value": "Sneeze", "label": "Sneeze" },
+        { "value": "Sigh", "label": "Sigh" },
+        { "value": "Yawn", "label": "Yawn" },
+        { "value": "Other vocalization", "label": "Other" }
+      ]
+    },
+    {
+      "id": "musicType",
+      "label": "Music",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Music"
+      },
+      "options": [
+        { "value": "Foreground music", "label": "Foreground" },
+        { "value": "Background music", "label": "Background" },
+        { "value": "Jingle or stinger", "label": "Jingle" },
+        { "value": "Instrumental", "label": "Instrumental" },
+        { "value": "Singing", "label": "Singing" },
+        { "value": "Beat or rhythm", "label": "Beat" }
+      ]
+    },
+    {
+      "id": "environmentType",
+      "label": "Environment",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Environmental sound"
+      },
+      "options": [
+        { "value": "Room activity", "label": "Room" },
+        { "value": "Object movement", "label": "Object" },
+        { "value": "Keyboard or mouse", "label": "Keyboard" },
+        { "value": "Door or furniture", "label": "Door" },
+        { "value": "Phone or alert", "label": "Alert" },
+        { "value": "Vehicle or traffic", "label": "Traffic" },
+        { "value": "Crowd ambience", "label": "Crowd" },
+        { "value": "Other environment", "label": "Other" }
+      ]
+    },
+    {
+      "id": "noiseType",
+      "label": "Noise",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Noise or artifact"
+      },
+      "options": [
+        { "value": "Background noise", "label": "Background" },
+        { "value": "Hum", "label": "Hum" },
+        { "value": "Hiss or static", "label": "Static" },
+        { "value": "Clipping", "label": "Clipping" },
+        { "value": "Distortion", "label": "Distortion" },
+        { "value": "Dropout", "label": "Dropout" },
+        { "value": "Echo or reverb", "label": "Echo" },
+        { "value": "Low volume", "label": "Low volume" }
+      ]
+    },
+    {
+      "id": "silenceType",
+      "label": "Silence",
+      "kind": "choice",
+      "layout": "row",
+      "required": true,
+      "visibleWhen": {
+        "field": "category",
+        "equals": "Silence"
+      },
+      "options": [
+        { "value": "Clean silence", "label": "Clean" },
+        { "value": "Pause", "label": "Pause" },
+        { "value": "Muted section", "label": "Muted" },
+        { "value": "Room tone only", "label": "Room tone" }
+      ]
+    },
+    {
+      "id": "needsReview",
+      "label": "Needs review",
+      "kind": "checkbox",
+      "layout": "notes"
+    },
+    {
+      "id": "annotationNote",
+      "label": "Annotation note",
+      "kind": "textarea",
+      "layout": "notes",
+      "rows": 2,
+      "placeholder": "Unclear audio, boundary notes, or reviewer context"
+    }
+  ]
+}

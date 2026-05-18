@@ -1,0 +1,176 @@
+{
+  "audio": {
+    "filename": "labelaudio-demo.mp3",
+    "durationMs": 34581,
+    "sampleRate": 48000,
+    "channelCount": 2
+  },
+  "channels": [
+    {
+      "id": "ch_1",
+      "index": 0,
+      "name": "Speaker 1"
+    },
+    {
+      "id": "ch_2",
+      "index": 1,
+      "name": "Speaker 2"
+    }
+  ],
+  "segments": [
+    {
+      "id": "voxtral_ch_1_000001",
+      "channelId": "ch_1",
+      "startMs": 500,
+      "endMs": 800,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Okay."
+    },
+    {
+      "id": "voxtral_ch_1_000002",
+      "channelId": "ch_1",
+      "startMs": 1200,
+      "endMs": 2300,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Yeah, that's fine."
+    },
+    {
+      "id": "voxtral_ch_1_000003",
+      "channelId": "ch_1",
+      "startMs": 2300,
+      "endMs": 6900,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "So you said this was your second call, but you've done it in previous days, then you're saying."
+    },
+    {
+      "id": "voxtral_ch_1_000004",
+      "channelId": "ch_1",
+      "startMs": 11400,
+      "endMs": 12400,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Oh, okay."
+    },
+    {
+      "id": "voxtral_ch_1_000005",
+      "channelId": "ch_1",
+      "startMs": 12600,
+      "endMs": 14100,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Well, yeah, then you probably would know."
+    },
+    {
+      "id": "voxtral_ch_1_000006",
+      "channelId": "ch_1",
+      "startMs": 15100,
+      "endMs": 17700,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Well, I'll just ask you a few questions about it."
+    },
+    {
+      "id": "voxtral_ch_1_000007",
+      "channelId": "ch_1",
+      "startMs": 17700,
+      "endMs": 18300,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Is that all right?"
+    },
+    {
+      "id": "voxtral_ch_1_000008",
+      "channelId": "ch_1",
+      "startMs": 18300,
+      "endMs": 18900,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Can we do that?"
+    },
+    {
+      "id": "voxtral_ch_1_000009",
+      "channelId": "ch_1",
+      "startMs": 19100,
+      "endMs": 20300,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "If I ask questions about it?"
+    },
+    {
+      "id": "voxtral_ch_1_000010",
+      "channelId": "ch_1",
+      "startMs": 33900,
+      "endMs": 34300,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Okay."
+    },
+    {
+      "id": "voxtral_ch_2_000011",
+      "channelId": "ch_2",
+      "startMs": 6900,
+      "endMs": 7400,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Oh, yeah, yeah."
+    },
+    {
+      "id": "voxtral_ch_2_000012",
+      "channelId": "ch_2",
+      "startMs": 7400,
+      "endMs": 10100,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "I've been on here for like, I don't know, maybe like two and a half weeks."
+    },
+    {
+      "id": "voxtral_ch_2_000013",
+      "channelId": "ch_2",
+      "startMs": 20100,
+      "endMs": 20900,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Yeah, you're fine, bro."
+    },
+    {
+      "id": "voxtral_ch_2_000014",
+      "channelId": "ch_2",
+      "startMs": 21000,
+      "endMs": 32700,
+      "labels": {},
+      "source": "vad",
+      "createdAt": "2026-05-10T07:52:21.925149+00:00",
+      "updatedAt": "2026-05-10T07:52:21.925149+00:00",
+      "transcript": "Really, all they're measuring is the quality of the conversation, responsiveness, and that's pretty much it."
+    }
+  ]
+}

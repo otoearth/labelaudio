@@ -1,0 +1,69 @@
+{
+  "id": "emotion-labeling",
+  "displayName": "Emotion labeling",
+  "primaryField": "emotion",
+  "unlabeledStyle": {
+    "color": "oklch(0.76 0.14 80)",
+    "prefix": "?",
+    "label": "Unlabeled"
+  },
+  "notesToggle": {
+    "title": "Review notes",
+    "activeWhenAny": ["needsReview", "annotationNote"]
+  },
+  "fields": [
+    {
+      "id": "emotion",
+      "label": "Emotion",
+      "kind": "choice",
+      "layout": "primary",
+      "required": true,
+      "options": [
+        {
+          "value": "Neutral",
+          "label": "Neutral",
+          "prefix": "N",
+          "color": "oklch(0.62 0.07 260)"
+        },
+        {
+          "value": "Happy",
+          "label": "Happy",
+          "prefix": "H",
+          "color": "oklch(0.74 0.16 92)"
+        },
+        {
+          "value": "Sad",
+          "label": "Sad",
+          "prefix": "S",
+          "color": "oklch(0.63 0.13 245)"
+        },
+        {
+          "value": "Angry",
+          "label": "Angry",
+          "prefix": "A",
+          "color": "oklch(0.65 0.2 30)"
+        },
+        {
+          "value": "Unclear",
+          "label": "Unclear",
+          "prefix": "?",
+          "color": "oklch(0.58 0.05 260)"
+        }
+      ]
+    },
+    {
+      "id": "needsReview",
+      "label": "Needs review",
+      "kind": "checkbox",
+      "layout": "notes"
+    },
+    {
+      "id": "annotationNote",
+      "label": "Annotation note",
+      "kind": "textarea",
+      "layout": "notes",
+      "rows": 2,
+      "placeholder": "Ambiguous tone, mixed emotion, or boundary notes"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+.venv
+.config
+__pycache__
+*.py[cod]
+.env
+.env.*
+!.env.template
+*.log
+*.tsbuildinfo
+coverage
+.DS_Store
+src/config/private-label-configs.generated.ts

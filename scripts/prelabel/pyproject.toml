@@ -1,0 +1,11 @@
+[project]
+name = "labelaudio-prelabel"
+version = "0.1.0"
+description = "Generate labelaudio prelabel JSON from two-channel audio using Voxtral transcription segments."
+readme = "README.md"
+requires-python = ">=3.10.6"
+dependencies = [
+    "mistralai>=2.4.5",
+    "mutagen>=1.47.0",
+    "python-dotenv>=1.2.2",
+]
